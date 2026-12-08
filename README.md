@@ -1,5 +1,9 @@
 # MindLockr
 
+Desktop app that keeps secrets encrypted with OpenPGP in a folder on your own disk. Go, Wails, React, TypeScript.
+
+`systems` · `Go` `Wails` `React` `OpenPGP` · [bok1c4.com](https://bok1c4.com/#work)
+
 ## What it is
 
 MindLockr is a desktop app for keeping secrets encrypted in a folder on your own disk. It is built with [Wails v2](https://wails.io): a Go backend does the cryptography and file access, and a React + TypeScript frontend (built with Vite) is the UI. All encryption uses OpenPGP through the [`gopenpgp/v3`](https://github.com/ProtonMail/gopenpgp) library. Today the app can encrypt text with a passphrase, generate and store PGP key pairs, encrypt and sign a message for a recipient's public key, and decrypt and verify such messages. Several areas in the sidebar (Credentials, Wallet, Network, Personal, Notes, Backups) and the `routes/files` pages are placeholders with no working code yet.
